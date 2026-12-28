@@ -1,0 +1,148 @@
+
+* {
+    box-sizing: border-box;
+  }
+  
+  .registration-page {
+    min-height: 100vh;
+    background: #f1f5f9;
+    padding: 50px 20px;
+    font-family: Arial, sans-serif;
+    color: #334155;
+  }
+  
+  .registration-card {
+    max-width: 750px;
+    margin: auto;
+    background: white;
+    padding: 35px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  }
+  
+  .registration-card h2 {
+    font-size: 30px;
+    margin: 0 0 30px;
+    color: #1e293b;
+  }
+  
+  .form-group {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    align-items: center;
+    margin-bottom: 22px;
+  }
+  
+  .form-group > label {
+    font-size: 16px;
+    font-weight: 600;
+  }
+  
+  .form-control {
+    width: 100%;
+    max-width: 350px;
+    padding: 11px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    background: white;
+    color: #334155;
+  }
+  
+  .form-control:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+  }
+  
+  .option-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+  
+  .option-group label {
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  
+  .option-group input {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    accent-color: #2563eb;
+  }
+  
+  .form-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 30px;
+    padding-top: 22px;
+    border-top: 1px solid #e2e8f0;
+  }
+  
+  .form-buttons button {
+    padding: 13px 30px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+  }
+  
+  .reset-btn {
+    background: #e2e8f0;
+    color: #334155;
+  }
+  
+  .reset-btn:hover {
+    background: #cbd5e1;
+  }
+  
+  .submit-btn {
+    background: #2563eb;
+    color: white;
+  }
+  
+  .submit-btn:hover {
+    background: #1d4ed8;
+  }
+  
+  .submitted-info {
+    margin-top: 30px;
+    padding: 22px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+  }
+  
+  .submitted-info h3 {
+    margin-top: 0;
+    font-size: 21px;
+    color: #1e293b;
+  }
+  
+  .submitted-info p {
+    font-size: 15px;
+    margin: 12px 0;
+  }
+  
+  @media (max-width: 550px) {
+    .registration-card {
+      padding: 25px 20px;
+    }
+  
+    .form-group {
+      grid-template-columns: 1fr;
+      gap: 9px;
+    }
+  
+    .form-buttons button {
+      flex: 1;
+    }
+  }
+  

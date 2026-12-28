@@ -1,0 +1,327 @@
+
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #d3d3d3;
+  }
+  
+  button {
+    cursor: pointer;
+  }
+  
+  /* Login */
+  
+  .login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #d3d3d3;
+  }
+  
+  .login-card {
+    width: 350px;
+    padding: 30px;
+    background: white;
+    border: 1px solid #999;
+    border-radius: 8px;
+    text-align: center;
+  }
+  
+  .username-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .username-row input {
+    width: 190px;
+    height: 30px;
+  }
+  
+  .login-card button {
+    background: #eeeeee;
+    border: 1px solid #999;
+    padding: 7px 20px;
+    border-radius: 3px;
+  }
+  
+  /* Game page */
+  
+  .game-page {
+    min-height: 100vh;
+    background: #d3d3d3;
+    padding: 20px;
+  }
+  
+  .game-header {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .game-header h1 {
+    margin-bottom: 8px;
+  }
+  
+  .game-container {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  
+  .game-description {
+    margin-bottom: 15px;
+  }
+  
+  .game-main-row {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    margin-bottom: 20px;
+  }
+  
+  .drawing-area {
+    flex: 0 0 250px;
+  }
+  
+  .hint-box {
+    flex: 1;
+  }
+  
+  .hint-box h3 {
+    margin-top: 0;
+  }
+  
+  .hint-box p {
+    line-height: 1.5;
+  }
+  
+  /* Game input rows */
+  
+  .game-inputs {
+    --label-width: 140px;
+    --label-gap: 8px;
+  }
+  
+  .word-display {
+    display: grid;
+    grid-template-columns: var(--label-width) max-content;
+    align-items: center;
+    column-gap: var(--label-gap);
+    margin-bottom: 15px;
+  }
+  
+  .word-display strong {
+    width: var(--label-width);
+  }
+  
+  .word-letters {
+    display: flex;
+    gap: 5px;
+  }
+  
+  .letter-box {
+    width: 35px;
+    height: 35px;
+    background: white;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+  }
+  
+  /* Guess Character and Guess Word */
+  
+  .guess-form {
+    margin: 0;
+    padding: 0;
+  }
+  
+  .input-group {
+    display: grid;
+    grid-template-columns: var(--label-width) var(--word-width) 65px;
+    align-items: center;
+    column-gap: var(--label-gap);
+    margin-bottom: 15px;
+  }
+  
+  .input-group label {
+    width: var(--label-width);
+  }
+  
+  .input-group input {
+    height: 35px;
+    background: white;
+    border: 1px solid black;
+    border-radius: 0;
+    padding: 5px;
+    min-width: 0;
+    width: 100%;
+  }
+  
+  .input-group input[maxlength="1"] {
+    width: 35px;
+    text-align: center;
+  }
+  
+  .input-group button {
+    width: 65px;
+    height: 35px;
+    padding: 0;
+    background-color: #eeeeee;
+    border: 1px solid #888;
+    border-radius: 3px;
+    cursor: pointer;
+  }
+  
+  /* Used letters */
+  
+  .used-letters {
+    display: grid;
+    grid-template-columns: var(--label-width) max-content;
+    column-gap: var(--label-gap);
+    align-items: center;
+    margin-bottom: 15px;
+  }
+  
+  .used-letters strong {
+    width: var(--label-width);
+  }
+  
+  /* Attempts */
+  
+  .attempt-info {
+    margin-top: 15px;
+  }
+  
+  .attempt-info p {
+    margin: 5px 0;
+  }
+  
+  /* Winning and losing message */
+  
+  .result-box {
+    margin-top: 25px;
+  }
+  
+  .win-message,
+  .lose-message {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .win-message {
+    color: green;
+  }
+  
+  .lose-message {
+    color: red;
+  }
+  
+  .play-again-btn {
+    display: block;
+    margin: 15px auto;
+    padding: 8px 18px;
+    background: #eeeeee;
+    border: 1px solid #888;
+    border-radius: 3px;
+    cursor: pointer;
+  }
+  
+  .final-score {
+    text-align: left;
+    margin-top: 20px;
+  }
+  
+  .final-score p {
+    margin: 8px 0;
+  }
+  
+  /* Logout */
+  
+  .game-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin: 20px 0;
+  }
+  
+  .logout-btn {
+    background: #eeeeee;
+  }
+  
+  /* Score history */
+  
+  .score-card {
+    margin-top: 25px;
+    background: none;
+    border: none;
+    padding: 0;
+    box-shadow: none;
+    text-align: left;
+  }
+  
+  .score-card h2 {
+    text-align: left;
+    margin-bottom: 15px;
+  }
+  
+  .table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+  }
+  
+  .score-card table {
+    border: none;
+    border-collapse: collapse;
+    background: transparent;
+    width: 100%;
+    text-align: left;
+  }
+  
+  .score-card th,
+  .score-card td {
+    border: none;
+    padding: 8px 15px 8px 0;
+    background: transparent;
+    text-align: left;
+  }
+  
+  .score-card th {
+    font-weight: bold;
+  }
+  
+  /* Mobile */
+  
+  @media (max-width: 600px) {
+    .game-page {
+      padding: 12px;
+    }
+  
+    .game-main-row {
+      gap: 15px;
+    }
+  
+    .drawing-area {
+      flex-basis: 180px;
+    }
+  
+    .drawing-area canvas {
+      max-width: 100%;
+    }
+  
+    .game-inputs {
+      --label-width: 120px;
+    }
+  
+    .input-group input:not([maxlength="1"]) {
+      max-width: 100%;
+    }
+  }
+  

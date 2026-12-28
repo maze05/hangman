@@ -1,18 +1,18 @@
 
-import { Routes, Route } from "react-router-dom";
+import { AuthProvider, useAuth } from "./context/AuthContext";
+import Login from "./components/Login";
+import Hangman from "./Hangman";
 
-import Home from "./pages/Home";
-import Books from "./pages/Books";
-import BookDetails from "./pages/BookDetails";
+function AppContent() {
+  const { isLoggedIn } = useAuth();
 
-function App() {
-  return (
-    <Routes>
-      <Route path="/" element={<Home />} />
-      <Route path="/books" element={<Books />} />
-      <Route path="/books/:id" element={<BookDetails />} />
-    </Routes>
-  );
+  return isLoggedIn ? <Hangman /> : <Login />;
 }
 
-export default App;
+export default function App() {
+  return (
+    <AuthProvider>
+      <AppContent />
+    </AuthProvider>
+  );
+}
